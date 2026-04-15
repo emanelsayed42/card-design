@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: url(2c326530c2e99fdae21092524e6f56b2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: "Dosis", sans-serif;
+}
+
+.card {
+    background-color: white;
+    width: 700px;
+    background-color: rgba(255, 255, 255, 80%);
+    backdrop-filter: blur(10px);
+    margin: 120px auto;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 12px;
+    box-shadow: 12px 12px 80px #ffeaf7;
+}
+
+.card .content {
+    padding: 30px;
+    width: 50%;
+}
+
+.card h1 {
+    width: 500px;
+}
+
+.card .chip {
+    width: 500px;
+}
+
+.card .chip span {
+    background-color: #f1fbff;
+    padding: 10px;
+    margin-right: 4px;
+    border-radius: 16px;
+    color: #C9BEFF;
+    font-weight: bold;
+}
+
+.content .tools {
+    margin-top: 30px;
+    display: flex;
+    gap: 12px;
+}
+
+.content .tools span {
+    margin-right: 8px;
+    font-size: 32px;
+    padding: 8px;
+}
+
+.tools div {
+    width: 60px;
+    height: 60px;
+    background-color:#f3f3f3;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tools .html {
+    color: red;
+}
+
+.tools .css {
+    color: orange;
+}
+
+.tools .js {
+    color: rgb(228 228 91);
+}
+
+.card .content p {
+    line-height: 1.4;
+    font-size: 20px;
+    color: grey;
+}
+
+.card .live a {
+    font-size: 20px;
+    color: #ff00cd;
+    font-weight: bold;
+}
+
+.card .live i {
+    color: #ff00cd;
+}
+
+.photos {
+    background: linear-gradient(to bottom, #f0d7f1, #C9BEFF, #FFDBFD);
+    width: 300px;
+    position: relative;
+    border-radius: 23px;
+}
+
+.photos .img1 {
+    width: 230px;
+    height: 368px;
+    background: url(a3c3f3a299bd2a86bf4bf5d55b22b589.jpg);
+    background-size: cover;
+    position: absolute;
+    right: 35px;
+    top: 15px;
+    transform: rotate(341deg);
+}
+
+.photos .img2 {
+    width: 239px;
+    height: 368px;
+    background: url(a3c3f3a299bd2a86bf4bf5d55b22b589.jpg);
+    background-size: cover;
+    position: absolute;
+    right: 0;
+    top: 12px;
+    transform: rotate(-14deg)
+}
